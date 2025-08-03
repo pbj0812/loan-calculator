@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>대출 상환 계산기</title>
+</head>
+<body>
+    <h2>대출 상환 기간 계산기</h2>
+    <form method="post" action="/result">
+        <label>대출금액 (원):</label>
+        <input type="number" name="loan_amount" required><br><br>
+
+        <label>연이율 (%):</label>
+        <input type="number" step="0.01" name="annual_interest_rate" required><br><br>
+
+        <label>매월 상환금 (원):</label>
+        <input type="number" name="monthly_payment" required><br><br>
+
+        <input type="submit" value="계산하기">
+    </form>
+</body>
+</html>
